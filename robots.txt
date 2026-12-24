@@ -1,6 +1,4 @@
-# robots.txt (Placeholder Configuration — Production domain unfinalized)
 User-agent: *
 Allow: /
 
-# Sitemap domain is a configurable placeholder pending production domain confirmation
-Sitemap: https://placeholder.example.com/sitemap.xml
+Sitemap: https://axiomgridai.github.io/sitemap.xml
