@@ -1,0 +1,26 @@
+# AxiomGrid AI Labs
+
+> Working Proof-of-Concept software studio building fast B2B RFQ websites, PDF-to-Excel automation tools, internal approval portals, and zero-hardware Smart TV operations displays.
+
+## Studio Overview
+- Website: https://axiomgridai.github.io/
+- Contact: axiomgrid.ai@gmail.com
+- GitHub: https://github.com/axiomgridAI
+- Location: Chennai, Tamil Nadu, India (serving India, UK, US, Australia, and Singapore B2B teams)
+- Operating model: Working interactive Proof-of-Concept prototype upfront before payment.
+
+## Core Offerings
+- **B2B Website & RFQ Upgrades:** Sub-2s mobile-ready quote calculators, broken `/quote/` & placeholder email fixes, multi-branch lead routing.
+- **PDF-to-Excel & Workflow Automation:** Automated extraction of GST bills, BOQs, rate confirmations, and vendor quotes into structured Excel/CSV sheets.
+- **Smart TV Queue & Operations Displays:** Browser-only lobby token boards and shop-floor status screens synced across Wi-Fi with zero custom kiosk hardware.
+- **Custom Internal Portals & Utilities:** Equipment lending/approval systems, AMC renewal & overdue invoice reminder dashboards, private zero-upload browser GIS/map converters.
+- **White-Label Engineering Partner:** Behind-the-scenes custom builds and automation for boutique web, SEO, and marketing agencies.
+
+## Live Interactive Demos
+- Smart TV Queue & Floor Token Display: https://axiomgridai.github.io/edit-showcase/demos/smart-tv-queue.html
+- Invoice & BOQ Text-to-Excel Workbench: https://axiomgridai.github.io/edit-showcase/demos/pdf-to-excel-workbench.html
+- AMC Renewal & Overdue Invoice Tracker: https://axiomgridai.github.io/edit-showcase/demos/amc-invoice-tracker.html
+- Instant B2B Quote & Proposal PDF Builder: https://axiomgridai.github.io/edit-showcase/demos/proposal-pdf-builder.html
+
+## Selected Articles
+- Why 4 Out of 10 B2B Engineering & Logistics Websites Silently Lose Quote Inquiries: https://medium.com/@axiomgrid.ai/why-4-out-of-10-b2b-engineering-logistics-websites-silently-lose-quote-inquiries-5ca8642b2767
